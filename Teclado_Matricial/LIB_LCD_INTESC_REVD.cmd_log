@@ -1,0 +1,10 @@
+xst -intstyle ise -ifn "D:/INTESC/Teclado_Matricial/LIB_LCD_INTESC_REVD.xst" -ofn "D:/INTESC/Teclado_Matricial/LIB_LCD_INTESC_REVD.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc6slx16-ftg256-2 LIB_LCD_INTESC_REVD.ngc LIB_LCD_INTESC_REVD.ngd  
+map -intstyle ise -p xc6slx16-ftg256-2 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o LIB_LCD_INTESC_REVD_map.ncd LIB_LCD_INTESC_REVD.ngd LIB_LCD_INTESC_REVD.pcf 
+par -w -intstyle ise -ol high -mt off LIB_LCD_INTESC_REVD_map.ncd LIB_LCD_INTESC_REVD.ncd LIB_LCD_INTESC_REVD.pcf 
+trce -intstyle ise -v 3 -s 2 -n 3 -fastpaths -xml LIB_LCD_INTESC_REVD.twx LIB_LCD_INTESC_REVD.ncd -o LIB_LCD_INTESC_REVD.twr LIB_LCD_INTESC_REVD.pcf 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6slx16-ftg256-2 LIB_LCD_INTESC_REVD.ngc LIB_LCD_INTESC_REVD.ngd  
+map -intstyle ise -p xc6slx16-ftg256-2 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o LIB_LCD_INTESC_REVD_map.ncd LIB_LCD_INTESC_REVD.ngd LIB_LCD_INTESC_REVD.pcf 
+par -w -intstyle ise -ol high -mt off LIB_LCD_INTESC_REVD_map.ncd LIB_LCD_INTESC_REVD.ncd LIB_LCD_INTESC_REVD.pcf 
+trce -intstyle ise -v 3 -s 2 -n 3 -fastpaths -xml LIB_LCD_INTESC_REVD.twx LIB_LCD_INTESC_REVD.ncd -o LIB_LCD_INTESC_REVD.twr LIB_LCD_INTESC_REVD.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f LIB_LCD_INTESC_REVD.ut LIB_LCD_INTESC_REVD.ncd 
